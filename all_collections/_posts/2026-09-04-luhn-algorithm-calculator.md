@@ -66,14 +66,6 @@ You can find my implementation of a Luhn algorithm calculator
 Use the `-c` flag to calculate a check digit, or the `-v` flag to verify a full
 number (This will return `1` if valid and `0` if invalid)
 
-[^1]: Cambridge dictionary: "noun, a number that is used in a computer program
-to help find or prevent errors" not to be comfused with a Czech digit, which is
-what people of Czechia have on the end of their hands
-[^2]: Oversimplification. In reality there are other factors at play when a
-card number is made-up.
-[^2]: The reason for this last mod 10 is that, without it, if the sum from step
-3 is a multiple of 10, the final answer for the check digit would be 10 and not
-0. 10 is obviously not a digit, so a valid number would be marked as invalid
-because it has a 0 at the end and not the impossible 10. Thank you to my friend
-Blake for finding out the reason for that. I have had to patch the code almost
-exactly 5 years later.
+[^1]: Cambridge dictionary: "noun, a number that is used in a computer program to help find or prevent errors" not to be comfused with a Czech digit, which is what people of Czechia have on the end of their hands
+[^2]: Oversimplification. In reality there are other factors at play when a card number is made-up.
+[^3]: The reason for this last mod 10 is that, without it, if the sum from step 3 is a multiple of 10, the final answer for the check digit would be 10 and not 0. 10 is obviously not a digit, so a valid number would be marked as invalid because it has a 0 at the end and not the impossible 10. Thank you to my friend Blake for finding out the reason for that. I have had to patch the code almost exactly 5 years later.
