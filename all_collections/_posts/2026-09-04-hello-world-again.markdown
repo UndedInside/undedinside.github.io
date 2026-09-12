@@ -10,6 +10,9 @@ Okay, for real this time...
 
 # Hello, World!
 
-Admittedly I forgot I even had this project, but after some fiddling around with Ruby, Jekyll, installing and uninstalling Gems, and even breaking my OS, we're back!
+Admittedly I forgot I even had this project, but after some fiddling around
+with Ruby, Jekyll, installing and uninstalling Gems, and even breaking my OS,
+we're back!
 
-I'm going to be adding several posts about projects I have worked on in the past, so stay tuned...
+I'm going to be adding several posts about projects I have worked on in the
+past, so stay tuned...
