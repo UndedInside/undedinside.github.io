@@ -224,3 +224,19 @@ anything that can read microchips will probably have a feature for this
 Thank you very much!
 
 [applause]
+
+# Addendum:
+
+Firstly I want to say thank you again for BSides London for giving me the opportunity to give my first talk on their rookie track. They are an incredibly friendly team and I would recommend it to anyone wanting to give their first talk.
+
+Secondly, I have a few things I would like to clear up:
+
+1. The data is stored as Least Significant Bit
+
+2. By "walking the one" what I meant was that I was setting each nibble to '1' and then seeing what changed. What I mentioned, but didn't elaborate on very well, was that this skipped over quite a few bits. A more fruitful method was to set each nibble to 8, then 4, then 2, then 1 - so that only one bit was set at a time and I actually moved across the nibble rather than skipping.
+
+3. The ISO format is 11784/11785.
+
+4. The proxmark 3 actually showed lots of useful information... when I used the right command. `lf fdxb read -@`is for continous read and only shows the hex. `lf fdxb read` gives much more useful information, as the headings were named instead of just 'Bits' 1 through 5.
+
+5. Just as I figured out how the Flipper stores each of the 'Bits', they renamed them to be much more descriptive and align with the Proxmark 3. I will talk about this in my in-depth write-up of FDX-B
